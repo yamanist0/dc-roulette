@@ -47,7 +47,7 @@ print(f"Synced {len(synced)} commands.")
 @app_commands.describe(role="The role to play with", chance="The 1/x chance for each member")
 async def roulette(interaction: discord.Interaction, role: discord.Role, odds: int):
 # waiting a sec so discord does not time out on us
-    print(f"Starting roulette with role {role.name} and odds {odds}")
+print(f"Roulette started: {role.name} (odds: {odds})")
     await interaction.response.defer(ephemeral=False)
 print(f"Roulette started: {role.name} | odds: {odds}")
     interaction.response.send_message("The bullets are being loaded...", ephemeral=True)
